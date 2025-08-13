@@ -4,7 +4,7 @@
     <data-source source="LOCAL" name="itcast@localhost" uuid="4c9f5d8d-a0a9-4caa-98c9-9e1a20020f82">
       <driver-ref>mysql.8</driver-ref>
       <synchronize>true</synchronize>
-      <jdbc-driver>com.mysql.jdbc.Driver</jdbc-driver>
+      <jdbc-driver>com.mysql.cj.jdbc.Driver</jdbc-driver>
       <jdbc-url>jdbc:mysql://localhost:3306/itcast</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
