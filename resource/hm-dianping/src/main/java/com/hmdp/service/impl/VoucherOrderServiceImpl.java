@@ -72,7 +72,7 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
         //6.3优惠券id
         voucherOrder.setVoucherId(voucherId);
         save(voucherOrder);
-        //7.返回订单ID
+        //7.返回订单ID//
         return Result.ok(orderId);
     }
 
